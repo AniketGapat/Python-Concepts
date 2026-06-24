@@ -61,3 +61,9 @@ print(student)
 
 student.popitem() # removes and returns the last key-value pair inserted into the dictionary.
 print(student)
+
+student.update({"hobbies": "football", "name" : "G Aniket"}) # updates the value of the existing key 'hobbies' to 'football' if it exists, and adds a new key-value pair 'age': 30 if 'age' does not exist in the dictionary.
+print(student)
+
+student.clear() # removes all the key-value pairs from the dictionary, leaving it empty.
+print(student)
