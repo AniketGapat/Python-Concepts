@@ -1,4 +1,7 @@
 # Creating a set
+empty_set = set() # creates an empty set
+print("Empty set:", empty_set)
+
 fruits = {"apple", "banana", "cherry", "banana"} # duplicate 'banana' will be ignored
 print("Initial set:", fruits)
 print("Length of set:", len(fruits)) # length will be 3 due to duplicate 'banana' being ignored
